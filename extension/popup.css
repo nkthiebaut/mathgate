@@ -117,6 +117,92 @@ h1 {
   padding: 16px;
 }
 
+.suggestions-section {
+  margin-bottom: 16px;
+  background: #fff8e6;
+  border: 1px solid #ffd666;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.suggestions-section h2 {
+  font-size: 14px;
+  color: #ad6800;
+  margin-bottom: 4px;
+}
+
+.suggestions-hint {
+  font-size: 11px;
+  color: #ad6800;
+  margin-bottom: 10px;
+}
+
+#suggestionsList {
+  list-style: none;
+}
+
+.suggestion-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  background: white;
+  border: 1px solid #ffe58f;
+  border-radius: 6px;
+  margin-bottom: 6px;
+}
+
+.suggestion-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.suggestion-domain {
+  font-size: 13px;
+  color: #333;
+  font-weight: 500;
+  word-break: break-all;
+}
+
+.suggestion-stats {
+  font-size: 10px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.add-suggestion-btn {
+  padding: 4px 10px;
+  background: #52c41a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+
+.add-suggestion-btn:hover {
+  background: #45a816;
+}
+
+.dismiss-btn {
+  padding: 4px 8px;
+  background: transparent;
+  color: #999;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 11px;
+  cursor: pointer;
+  margin-left: 4px;
+  flex-shrink: 0;
+}
+
+.dismiss-btn:hover {
+  background: #f5f5f5;
+  color: #666;
+}
+
 .help-section {
   background: #f0f4f8;
   padding: 12px;
