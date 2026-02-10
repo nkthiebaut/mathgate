@@ -5,7 +5,8 @@
   "description": "Solve a math problem to access distracting sites",
   "permissions": [
     "storage",
-    "scripting"
+    "scripting",
+    "tabs"
   ],
   "host_permissions": [
     "<all_urls>"
